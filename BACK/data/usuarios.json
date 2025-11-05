@@ -1,0 +1,50 @@
+[
+  {
+    "cuenta": "Emilio",
+    "contrasena": "PanTostado",
+    "nombre": "Jorge Emilio Avila Valadez ",
+    "pagado": false,
+    "examenRealizado": false,
+    "aprobado": false
+  },
+  {
+    "cuenta": "Diego",
+    "contrasena": "palitoSeco",
+    "nombre": "Diego Abraham Delgado Rodríguez",
+    "pagado": false,
+    "examenRealizado": false,
+    "aprobado": false
+  },
+  {
+    "cuenta": "Rey",
+    "contrasena": "Tupulainas",
+    "nombre": "Rey Emmanuel Picazo Perez",
+    "pagado": false,
+    "examenRealizado": false,
+    "aprobado": false
+  },
+  {
+    "cuenta": "Maxy",
+    "contrasena": "Busca-minas",
+    "nombre": "Maxy Emiliano Velazquez Cuellar",
+    "pagado": false,
+    "examenRealizado": false,
+    "aprobado": false
+  },
+  {
+    "cuenta": "Josu",
+    "contrasena": "GuamaBanquetera",
+    "nombre": "Josue Palacio Torres",
+    "pagado": false,
+    "examenRealizado": false,
+    "aprobado": false
+  },
+  {
+    "cuenta": "Luis",
+    "contrasena": "Polito",
+    "nombre": "Luis Angel Baltazar Gonzalez",
+    "pagado": false,
+    "examenRealizado": false,
+    "aprobado": false
+  }
+]
